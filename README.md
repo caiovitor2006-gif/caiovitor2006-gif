@@ -1,6 +1,8 @@
-[![Caio Rebouças · AI Application Developer](portfolio.svg)](https://caiovitor2006-gif.github.io/)
+[![Caio Rebouças · Software Developer](portfolio.svg)](https://caiovitor2006-gif.github.io/)
 
-I build AI applications, websites and multiplayer games. I work with Python, JavaScript, TypeScript, Godot and Unity, from the first prototype through testing and release.
+I build web apps, tools and multiplayer games. I use AI to help me write and review code, then test features myself, reproduce bugs and verify fixes.
+
+**Tech stack** · Python, JavaScript, TypeScript, Godot and Unity
 
 **Open to remote developer roles** · English & Portuguese · [LinkedIn](https://www.linkedin.com/in/caio-rebou%C3%A7as-7bb32214a/) · [Portfolio](https://caiovitor2006-gif.github.io/)
 
@@ -16,6 +18,6 @@ I build AI applications, websites and multiplayer games. I work with Python, Jav
 
 **Games** · [DungeonBound](https://github.com/caiovitor2006-gif/DungeonBound-Showcase) · [Acting Out](https://github.com/caiovitor2006-gif/ActingOut-Showcase) · [VipersLike](https://github.com/caiovitor2006-gif/VipersLike-Showcase)
 
-**AI & web applications** · [Karaoke Creator](https://github.com/caiovitor2006-gif/KaraokeCreator-Showcase) · [Beers Delivery](https://github.com/caiovitor2006-gif/BeersDelivery-Showcase) · [FadeBoss](https://github.com/caiovitor2006-gif/FadeBoss-Showcase) · [Relluvo](https://github.com/caiovitor2006-gif/caiovitor2006-gif.github.io/tree/main/projects/relluvo)
+**Tools & web apps** · [Karaoke Creator](https://github.com/caiovitor2006-gif/KaraokeCreator-Showcase) · [Beers Delivery](https://github.com/caiovitor2006-gif/BeersDelivery-Showcase) · [FadeBoss](https://github.com/caiovitor2006-gif/FadeBoss-Showcase) · [Relluvo](https://github.com/caiovitor2006-gif/caiovitor2006-gif.github.io/tree/main/projects/relluvo)
 
 [Explore all 10 projects →](https://caiovitor2006-gif.github.io/#work)
